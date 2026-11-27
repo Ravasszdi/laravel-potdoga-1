@@ -20,8 +20,8 @@ class DatabaseSeeder extends Seeder
     {
         User::factory(10)->create();
         Trader::factory(10)->create();
-        Ticket::factory(10)->create();
         Event::factory(10)->create();
+        Ticket::factory(10)->create();
 
         User::factory()->create([
             'name' => 'Test User',

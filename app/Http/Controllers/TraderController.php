@@ -13,7 +13,7 @@ class TraderController extends Controller
      */
     public function index()
     {
-        //
+        return Trader::all();
     }
 
     /**
@@ -21,7 +21,7 @@ class TraderController extends Controller
      */
     public function create()
     {
-        //
+        return Trader::getModel();
     }
 
     /**
@@ -29,15 +29,19 @@ class TraderController extends Controller
      */
     public function store(StoreTraderRequest $request)
     {
-        //
+        Trader::create([
+            "name"=>$request->name,
+            "description"=>$request->description,
+            "country"=>$request->country,
+        ]);
     }
 
     /**
      * Display the specified resource.
      */
-    public function show(Trader $trader)
+    public function show($id)
     {
-        //
+        return Trader::find($id);
     }
 
     /**
@@ -45,7 +49,7 @@ class TraderController extends Controller
      */
     public function edit(Trader $trader)
     {
-        //
+
     }
 
     /**
@@ -59,8 +63,8 @@ class TraderController extends Controller
     /**
      * Remove the specified resource from storage.
      */
-    public function destroy(Trader $trader)
+    public function destroy($id)
     {
-        //
+        Trader::destroy($id);
     }
 }

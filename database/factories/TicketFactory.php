@@ -21,8 +21,8 @@ class TicketFactory extends Factory
     public function definition(): array
     {
         return [
-            "user_id"=>User::all()->random(),
-            "event_id"=>Event::all()->random(),
+            "user_id"=>User::all()->random()->id,
+            "event_id"=>Event::all()->random()->id,
             "status"=> fake()->sentence(),
         ];
     }

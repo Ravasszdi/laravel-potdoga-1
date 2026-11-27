@@ -22,7 +22,7 @@ class EventFactory extends Factory
             "name"=>fake()->name(),
             "time"=>fake()->dateTime(),
             "address"=>fake()->address(),
-            "trader_id"=>Trader::all()->random(),
+            "trader_id"=>Trader::all()->random()->id,
         ];
     }
 }

@@ -13,7 +13,7 @@ class EventController extends Controller
      */
     public function index()
     {
-        //
+        return Event::all();
     }
 
     /**
@@ -37,7 +37,7 @@ class EventController extends Controller
      */
     public function show(Event $event)
     {
-        //
+        return view(Event::findOrFail($event->id));
     }
 
     /**
@@ -45,7 +45,6 @@ class EventController extends Controller
      */
     public function edit(Event $event)
     {
-        //
     }
 
     /**
@@ -61,6 +60,6 @@ class EventController extends Controller
      */
     public function destroy(Event $event)
     {
-        //
+        $event->delete();
     }
 }

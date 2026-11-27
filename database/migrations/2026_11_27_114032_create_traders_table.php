@@ -1,5 +1,6 @@
 <?php
 
+use App\Models\Trader;
 use Illuminate\Database\Migrations\Migration;
 use Illuminate\Database\Schema\Blueprint;
 use Illuminate\Support\Facades\Schema;
@@ -18,6 +19,22 @@ return new class extends Migration
             $table->string("description");
             $table->string("country");
         });
+
+        Trader::create([
+            "name"=>"Temetkezési válalat!",
+            "description"=>"elégé egyértelmű hogy mit csinálnak",
+            "country"=>"Zettország",
+        ]);
+        Trader::create([
+            "name"=>"Tanárnő inc.",
+            "description"=>"A dolgozat javítás mester fokon!",
+            "country"=>"Magyaroszág",
+        ]);
+        Trader::create([
+            "name"=>"haza akarok menni inc.",
+            "description"=>"haza akarok menni!",
+            "country"=>"OTTHON!!!",
+        ]);
     }
 
     /**
