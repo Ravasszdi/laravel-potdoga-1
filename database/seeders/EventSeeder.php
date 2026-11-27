@@ -13,6 +13,6 @@ class EventSeeder extends Seeder
      */
     public function run(): void
     {
-        Event::factory(10);
+        Event::factory(10)->create();
     }
 }

@@ -13,6 +13,6 @@ class TraderSeeder extends Seeder
      */
     public function run(): void
     {
-        Trader::factory(10);
+        Trader::factory(10)->create();
     }
 }

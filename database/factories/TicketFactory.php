@@ -23,7 +23,7 @@ class TicketFactory extends Factory
         return [
             "user_id"=>User::all()->random(),
             "event_id"=>Event::all()->random(),
-            "status"=> fake()->sentence,
+            "status"=> fake()->sentence(),
         ];
     }
 }

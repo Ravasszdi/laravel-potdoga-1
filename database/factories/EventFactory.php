@@ -21,7 +21,7 @@ class EventFactory extends Factory
         return [
             "name"=>fake()->name(),
             "time"=>fake()->dateTime(),
-            "address"=>fake()->address,
+            "address"=>fake()->address(),
             "trader_id"=>Trader::all()->random(),
         ];
     }

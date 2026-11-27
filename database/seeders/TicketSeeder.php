@@ -14,6 +14,6 @@ class TicketSeeder extends Seeder
      */
     public function run(): void
     {
-        Ticket::factory(10);
+        Ticket::factory(10)->create();
     }
 }
