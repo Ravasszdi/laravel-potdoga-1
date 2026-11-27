@@ -3,6 +3,7 @@
 namespace Database\Factories;
 
 use App\Models\Event;
+use App\Models\Trader;
 use Illuminate\Database\Eloquent\Factories\Factory;
 
 /**
@@ -18,7 +19,10 @@ class EventFactory extends Factory
     public function definition(): array
     {
         return [
-            //
+            "name"=>fake()->name(),
+            "time"=>fake()->dateTime(),
+            "address"=>fake()->address,
+            "trader_id"=>Trader::all()->random(),
         ];
     }
 }

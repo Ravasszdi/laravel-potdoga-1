@@ -14,6 +14,10 @@ return new class extends Migration
         Schema::create('events', function (Blueprint $table) {
             $table->id();
             $table->timestamps();
+            $table->string("name");
+            $table->dateTime("time");
+            $table->string("address");
+            $table->foreignId("trader_id");
         });
     }
 
