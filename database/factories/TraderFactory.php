@@ -18,7 +18,9 @@ class TraderFactory extends Factory
     public function definition(): array
     {
         return [
-            //
+            "name"=>fake()->company(),
+            "description"=>fake()->text(),
+            "country"=>fake()->country(),
         ];
     }
 }
