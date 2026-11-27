@@ -17,7 +17,7 @@ return new class extends Migration
             $table->string("name");
             $table->dateTime("time");
             $table->string("address");
-            $table->foreignId("trader_id");
+            $table->foreignId("trader_id")->constrained();
         });
     }
 
