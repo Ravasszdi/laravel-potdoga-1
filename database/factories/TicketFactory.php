@@ -2,8 +2,11 @@
 
 namespace Database\Factories;
 
+use App\Models\Event;
 use App\Models\Ticket;
+use App\Models\User;
 use Illuminate\Database\Eloquent\Factories\Factory;
+use Illuminate\Support\Testing\Fakes\Fake;
 
 /**
  * @extends Factory<Ticket>
@@ -18,7 +21,9 @@ class TicketFactory extends Factory
     public function definition(): array
     {
         return [
-            //
+            "user_id"=>User::all()->random(),
+            "event_id"=>Event::all()->random(),
+            "status"=> fake()->sentence,
         ];
     }
 }
